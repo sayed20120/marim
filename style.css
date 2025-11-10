@@ -1,0 +1,39 @@
+body{
+    background-image: url(coffee.jpg);
+
+}
+
+sayed{
+    margin-left: 250px;
+}
+
+h1{
+    color: white;
+    margin-top:80px;
+    
+}
+
+h2{
+    color: white;
+  
+}
+
+nav h2{
+    color: white;
+   
+}
+h4{
+    color: white;
+}
+
+p{
+    color: white;
+}
+
+nav{
+ width: 100%;
+}
+li{
+    padding: 27px;
+    font-size: 20px;
+}
